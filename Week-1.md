@@ -9,5 +9,5 @@
 * randomizer for dart's color
 * dart inspector
 
-
+![What's inside is what matters](https://user-images.githubusercontent.com/55445149/68508662-3c07f000-026f-11ea-9d14-21380cf6c62e.png)
 
