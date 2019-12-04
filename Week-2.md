@@ -2,10 +2,11 @@
 * randomizer for dart's color
 * camera movement along Z axes and rotation along Y axes
 * setting up the game hub
+* dartboard modelling 
 
 ## **What will be done this week:**
 * dart inspector
-* dartboard modelling and positioning
+* world scaling and positioning
 * BUGFIX: colour randomizer
 
 
