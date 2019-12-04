@@ -8,4 +8,4 @@
 * dartboard modelling and positioning
 * BUGFIX: colour randomizer
 
-![]((https://user-images.githubusercontent.com/55445149/70183126-78e7cb00-16e5-11ea-8db3-03ac5eda41e5.gif)
+![]((user-images.githubusercontent.com/55445149/70183126-78e7cb00-16e5-11ea-8db3-03ac5eda41e5.gif)
